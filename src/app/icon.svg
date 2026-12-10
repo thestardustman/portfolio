@@ -1,0 +1,23 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" fill="#1A1B1E" />
+  <!-- Authentic broken-loop Rhine Lab geometry with rounded caps -->
+  <path
+    d="M36 27.5C39.2 23.6 42.5 21 47 21C53.0751 21 58 25.9249 58 32C58 38.0751 53.0751 43 47 43C40.5 43 36.4 37.4 32 32C27.6 26.6 23.5 21 17 21C10.9249 21 6 25.9249 6 32C6 38.0751 10.9249 43 17 43C22.4 43 26.2 38.9 29.8 34.4"
+    stroke="#F0EFEA"
+    stroke-width="4.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M17 27.8V36.2M12.8 32H21.2"
+    stroke="#F0EFEA"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M42.8 32H51.2"
+    stroke="#F0EFEA"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+</svg>

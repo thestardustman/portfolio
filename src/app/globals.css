@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  --bg-canvas: #F0EFEA;
+  --bg-panel: #F7F6F2;
+  --bg-subtle: #E6E4DC;
+  --text-primary: #141517;
+  --text-muted: #55585F;
+  --text-faint: #7E8087;
+  --border-hairline: #D4D2CA;
+  --accent-orange: #E65525;
+  --accent-ochre: #E5A93B;
+  --accent-teal: #32A89C;
+  --scrollbar-track: #F0EFEA;
+  --scrollbar-thumb: #1A1B1E;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #121316;
+  --bg-panel: #1A1B1E;
+  --bg-subtle: #23262B;
+  --text-primary: #F0EFEA;
+  --text-muted: #9699A1;
+  --text-faint: #6D7078;
+  --border-hairline: #2C2F36;
+  --accent-orange: #E65525;
+  --accent-ochre: #E5A93B;
+  --accent-teal: #32A89C;
+  --scrollbar-track: #1A1B1E;
+  --scrollbar-thumb: #52555C;
+}
+
+@theme inline {
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+* {
+  border-radius: 0px;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+/* Firefox-only scrollbar fallback so Chrome/Edge keep ::-webkit-scrollbar styling */
+@supports not selector(::-webkit-scrollbar) {
+  html,
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  }
+}
+
+/* Dieter Rams / Rhine Lab 6px architectural scrollbar (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active {
+  background: #E65525;
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--scrollbar-track);
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background-color 150ms linear, color 150ms linear;
+}
+
+/* Machined 6px circular Braun status lamp */
+.status-led {
+  border-radius: 9999px !important;
+}
+
+/* Minimal Braun hardware hairline volume control on charcoal housing */
+input[type="range"].braun-slider-charcoal {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 1px;
+  background: #3A3D45;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].braun-slider-charcoal::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 8px;
+  height: 8px;
+  background: #F0EFEA;
+  border: none;
+  cursor: pointer;
+  transition: background-color 120ms linear;
+}
+
+input[type="range"].braun-slider-charcoal:hover::-webkit-slider-thumb,
+input[type="range"].braun-slider-charcoal:active::-webkit-slider-thumb {
+  background: var(--accent-orange);
+}
+
+input[type="range"].braun-slider-charcoal::-moz-range-thumb {
+  width: 8px;
+  height: 8px;
+  background: #F0EFEA;
+  border: none;
+  border-radius: 0px;
+  cursor: pointer;
+}
+
+input[type="range"].braun-slider-charcoal:hover::-moz-range-thumb,
+input[type="range"].braun-slider-charcoal:active::-moz-range-thumb {
+  background: var(--accent-orange);
+}
+
+::selection {
+  background-color: var(--accent-orange);
+  color: #F0EFEA;
+}
+
+section[id],
+footer[id] {
+  scroll-margin-top: 64px;
+}
