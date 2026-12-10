@@ -1,4 +1,4 @@
-# Satya Darma Padmakumara — Portfolio (`RHINE LAB · CMPT CTRL`)
+# Satya Darma Padmakumara — Portfolio (Arknights Themed)
 
 Static-export personal portfolio built with Next.js (App Router), TypeScript, Tailwind CSS, and Framer Motion, styled after **Dieter Rams (Braun industrial minimalism)**, **Swiss International Typographic Style**, and **Arknights: Lone Trail**.
 
